@@ -13,4 +13,9 @@ import { Footer } from './components/footer/footer';
 })
 export class App {
   protected readonly title = signal('tutorial_app');
+  currentStatus: string = 'No Engine Selected';
+
+  changeEngine(engineName: string) {
+    this.currentStatus = 'Now Running On: ' + engineName;
+  }
 }

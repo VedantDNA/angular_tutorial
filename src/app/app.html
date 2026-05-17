@@ -6,5 +6,12 @@
   <app-feature-card title="Feature 3" description="Feature 3 Description" icon="icon 3" />
   <app-feature-card title="Feature 4" description="Feature 4 Description" icon="icon 4" />
 </div>
+
+<button (click)="changeEngine('Spring Boot')">Activate Backend</button>
+<button (click)="changeEngine('PostgreSQL')">Activate Database</button>
+<hr>
+<h3>System Workspace Status</h3>
+<p>{{ currentStatus }}</p>
+
 <app-footer />
 <router-outlet />
